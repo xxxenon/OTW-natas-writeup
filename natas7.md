@@ -1,0 +1,2 @@
+Vemos que hay links a "Home" y "About". Al ingresar vemos que en la url se utiliza un parametro "page". En el condigo fuente vemos una pista que nos dice que la contraseña para natas8 se encuentra en /etc/natas_webpass/natas8, Si ahora ingresamos a la url poniendo esto en el parametro de page obtenemos la password (path traversal)
+xcoXLmzMkoIP9D7hlgPlh9XD7OgLAe5Q

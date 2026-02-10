@@ -1,0 +1,2 @@
+Nos dice que no estamos logueados. Revisando vemos que hay una cookie llamada loggedin, si cambiamos el valor de 0 a 1 y recargamos la pagina ya tendremos acceso a la password del siguiente user. 
+0RoJwHdSKWFTYR5WuiAewauSuNaBXned

@@ -1,0 +1,2 @@
+Nos dice que no estamos autorizados a ver el contenido dependiendo desde el link del que vengamos, cuando entramos por primera vez estamos desde "", si le damos al refresh vemos que venimos desde la pagina misma. Revisando las request que se hacen vemos que la solicitud a la pagina lleva un header "referer" el cual lleva la pagina desde la cual venimos. Utilizando algun proxy (burpsuite o postman) o mandando la consulta por curl a mano podemos modificar el header para poder ingresar y ver el contenido. 
+0n35PkggAPm2zbEpOU802c0x0Msn1ToK
